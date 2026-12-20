@@ -15,6 +15,8 @@ Marina-GPT is a Python-based AI agent designed for intelligent conversations, au
 
 Built with a modular architecture, Marina-GPT supports Android through Termux and other Python-compatible environments.
 
+Compatible with Termux environment
+
 ✨ Features
 
 Feature| Description
