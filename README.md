@@ -1,4 +1,4 @@
-#Marina-GPT
+# MarinaGPTv3.0 ,Improvements come from Kirozaku.
 
 <p align="center">
   <b>An Extensible AI Agent Powered by OpenRouter & DeepSeek</b>
