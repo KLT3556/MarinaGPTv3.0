@@ -1,4 +1,4 @@
-# MarinaGPTv3.0 ,Improvements come from Kirozaku.
+# MarinaGPTv7.0VN,Improvements come from Kirozaku.
 
 <p align="center">
   <b>An Extensible AI Agent Powered by OpenRouter & DeepSeek</b>
@@ -17,6 +17,7 @@ Built with a modular architecture, Marina-GPT supports Android through Termux an
 
 Compatible with Termux environment
 
+We have localized it from Kirozaku's MarinaGPTv7.0.
 ✨ Features
 
 Feature| Description
