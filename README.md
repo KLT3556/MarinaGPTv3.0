@@ -43,7 +43,7 @@ pkg install python git -y
 
 2. Download Marina-GPT
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/KLT3556/MarinaGPTv3.0
 
 Enter the project directory:
 
